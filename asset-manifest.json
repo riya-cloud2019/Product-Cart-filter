@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/Product-Cart-filter/static/css/main.8b00e9bb.css",
+    "main.js": "/Product-Cart-filter/static/js/main.681b308d.js",
+    "static/js/453.cf97ecbf.chunk.js": "/Product-Cart-filter/static/js/453.cf97ecbf.chunk.js",
+    "static/media/headphones.jpg": "/Product-Cart-filter/static/media/headphones.2145b808c4d612e8019b.jpg",
+    "static/media/laptop.jpg": "/Product-Cart-filter/static/media/laptop.84adae987cc54cea4b53.jpg",
+    "static/media/keyboard.jpg": "/Product-Cart-filter/static/media/keyboard.6e6a4371888b57c76337.jpg",
+    "index.html": "/Product-Cart-filter/index.html",
+    "main.8b00e9bb.css.map": "/Product-Cart-filter/static/css/main.8b00e9bb.css.map",
+    "main.681b308d.js.map": "/Product-Cart-filter/static/js/main.681b308d.js.map",
+    "453.cf97ecbf.chunk.js.map": "/Product-Cart-filter/static/js/453.cf97ecbf.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8b00e9bb.css",
+    "static/js/main.681b308d.js"
+  ]
+}
